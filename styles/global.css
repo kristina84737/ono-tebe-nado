@@ -1,13 +1,11 @@
 *,
-*::before,
-*::after {
+*::after,
+*::before {
   box-sizing: border-box;
 }
 
 body {
-  width: 1100px;
-  margin: 0 auto;
-  font-family: Raleway, sans-serif;
+  margin: 0;
 }
 
 h1,
@@ -19,8 +17,7 @@ h6,
 p,
 ul,
 ol,
-li,
-blockquote {
+li {
   margin: 0;
   padding: 0;
 }
@@ -29,6 +26,24 @@ a {
   color: inherit;
 }
 
-img {
-  width: 100%;
+button,
+input {
+  color: currentColor;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
